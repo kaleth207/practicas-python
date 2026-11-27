@@ -1,1 +1,2 @@
-print("Hola desde mi ordenador")
+nombre = input("¿Como te llamas? ")
+print("Hola", nombre)
